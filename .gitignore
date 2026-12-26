@@ -35,3 +35,9 @@ jest-test-results.json
 
 # Optional: if using TurboRepo or monorepo
 turbo/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
